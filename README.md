@@ -9,7 +9,7 @@ Aria Reed, étudiante brésilienne endeuillée, garde sur elle la rose que sa m�
 - 🌹 Site officiel : https://bloosty29.github.io/
 - 📖 Lire le roman sur Wattpad : https://www.wattpad.com/story/342098574-the-black-heart-of-the-rose
 - ✍️ Profil de l'autrice : https://www.wattpad.com/user/Bloosty29
-- 🎬 TikTok : https://www.tiktok.com/@bloosty.w · 📌 Pinterest : https://fr.pinterest.com/bloosty29/
+- 🎬 TikTok : https://www.tiktok.com/@bloosty.w · 📌 Pinterest : https://fr.pinterest.com/bloostyw/
 
 **Genres :** dark romance · romance mafieuse · slow burn · suspense psychologique · secrets de famille
 **Langue :** français · **Statut :** en cours de publication
