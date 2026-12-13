@@ -1,0 +1,42 @@
+/* Feuille commune des pages intérieures — même identité que l'accueil */
+:root{color-scheme:dark;--bg:#0f0709;--bg2:#1b0b10;--ink:#efe6e1;--soft:#c9b6b1;--acc:#c8173f;--moon:#e8e4da;--line:#3a1820}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(38px,6vw,68px)}h2{font-size:clamp(28px,3.6vw,40px);margin-top:1.4em}h3{font-size:clamp(23px,2.4vw,28px);margin-top:1.2em}
+a{color:var(--ink);text-underline-offset:3px}a:hover{color:#f3d9dd}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+p,li{max-width:68ch}.soft{color:var(--soft)}
+.w{max-width:960px;margin:auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--acc);color:#fff;padding:8px 14px;z-index:9}.skip:focus{left:10px}
+/* navigation */
+.nav{position:sticky;top:0;z-index:5;background:rgba(15,7,9,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav .w{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding-top:10px;padding-bottom:10px;max-width:1120px}
+.nav .logo{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:700;text-decoration:none;margin-right:auto}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--soft)}.nav ul a[aria-current]{color:var(--ink);border-bottom:1px solid var(--acc)}
+.nav .btn{padding:8px 16px;margin:0;font-size:14px}
+/* en-tête de page */
+.top{background:radial-gradient(circle at 80% 10%,#3a1420 0,transparent 55%),linear-gradient(#0f0709,#24090f);padding:56px 0 44px;border-bottom:1px solid var(--line)}
+.crumbs{font-size:14px;color:var(--soft);margin-bottom:16px}.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.crumbs li+li::before{content:"›";margin-right:6px}
+.lead{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(21px,2.4vw,27px);color:#f3d9dd;max-width:40ch}
+main section{padding:8px 0 24px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:40px;margin:6px 10px 6px 0}
+.btn:hover{color:#fff;background:#a8102f}.btn.o{background:transparent;border:1px solid var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:18px 0}
+.facts div{background:var(--bg2);padding:16px 18px}.facts dt{font-size:13px;color:var(--soft);font-weight:600}.facts dd{margin:2px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}.cards article{border-top:2px solid var(--acc);padding-top:12px}.cards h3{margin-top:0}
+.note{background:var(--bg2);border-left:3px solid var(--acc);padding:16px 20px;margin:22px 0}
+.note p{margin:.3em 0}
+figure{margin:26px 0}figure img{width:100%;height:auto;border:1px solid var(--line);display:block}figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600;font-size:18px}details p{margin:.6em 0 0}
+.cta{background:var(--bg2);border:1px solid var(--line);padding:28px;margin:36px 0;text-align:center}.cta p{margin:0 auto 10px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0;padding:0;list-style:none}
+.more a{display:block;border:1px solid var(--line);padding:14px 16px;text-decoration:none;height:100%}.more a:hover{border-color:var(--acc)}
+.more b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px}.more span{font-size:14px;color:var(--soft)}
+footer{background:#080304;padding:40px 0 32px;margin-top:40px;border-top:1px solid var(--line);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;gap:10px 24px;margin:12px 0}
+@media(max-width:640px){body{font-size:16px}.nav{position:static}.nav ul{gap:2px 14px;font-size:14px}.nav .btn{width:100%;text-align:center}.top{padding:36px 0 30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

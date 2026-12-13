@@ -1,0 +1,17 @@
+# The Black Heart of the Rose — site officiel de Bloosty
+# Tous les robots sont autorisés, y compris les moteurs de recherche IA.
+# OAI-SearchBot (ChatGPT Search), PerplexityBot et Bingbot sont cités explicitement.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bloosty29.github.io/sitemap.xml
